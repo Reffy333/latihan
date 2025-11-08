@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Latihan Input Nilai Mahasiswa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Form Input Nilai Mahasiswa</h2>
+  <form id="gradeForm">
+    <input id="nim" placeholder="NIM" required><br><br>
+    <input id="nama" placeholder="Nama" required><br><br>
+    <input id="matkul" placeholder="Mata Kuliah" required><br><br>
+    <input id="nilai" placeholder="Nilai" required><br><br>
+    <button type="submit" id="submitBtn">Simpan Nilai</button>
+    <button type="button" id="cancelBtn" style="display:none;">Batal</button>
+  </form>
+
+  <h3>Data Nilai Mahasiswa</h3>
+  <table border="1">
+    <thead>
+      <tr>
+        <th>NIM</th>
+        <th>Nama</th>
+        <th>Mata Kuliah</th>
+        <th>Nilai</th>
+        <th>Aksi</th> <!-- Kolom baru untuk tombol Edit & Hapus -->
+      </tr>
+    </thead>
+    <tbody id="tabelData"></tbody>
+  </table>
+
+  <!-- Jalankan logic JS -->
+  <script type="module" src="logic.js"></script>
+</body>
+</html>
